@@ -29,7 +29,6 @@ class BigText extends StatelessWidget {
         color: color,
         fontFamily: fontFamily,
         fontWeight: fontWeight,
-
       ),
     );
   }

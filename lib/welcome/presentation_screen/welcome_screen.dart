@@ -54,7 +54,14 @@ class WelcomeScreen extends StatelessWidget {
               onTap: (){
                 Get.to(const LoginPage());
               },
-                child: CustomButton(text: 'Get Started'),
+                child: CustomButton(
+                    text: 'Get Started',
+                  rightWidget: Icon(
+                    Icons.arrow_forward,
+                    color: Colors.white,
+                    size: 20,
+                  ),
+                ),
             ),
           ],
         ),
